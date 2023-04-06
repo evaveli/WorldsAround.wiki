@@ -1,0 +1,5 @@
+# Week 1
+In the first week, where the main discussion was what project we would deal with as a group during the subject, I gave the idea of ​​the project which was the management system of a supermarket. Other ideas were also thrown by the members of the group. The idea of ​​the supermarket would deal with the users, where there would be different levels of users such as administrators, entrepreneurs, sellers, etc., it would deal with the sale of products and also other jobs. I also told about the advantages of the project ideas and how the realization of this project would continue.
+
+# Week 2
+After choosing the project idea that was the game, it was time to draw the sketches of how the game would look in the foreground. On one sheet I drew three different sketches where there were views of: Main Menu, Settings and Pause. Each outline has its own different specifications and each has its own connections with each other. At the group meeting, I presented these sketches and we discussed where there could be changes. In the end, after some discussions and ideas from the group members, small improvements were made.
