@@ -3,3 +3,6 @@ In the first week, where the main discussion was what project we would deal with
 
 # Week 2
 After choosing the project idea that was the game, it was time to draw the sketches of how the game would look in the foreground. On one sheet I drew three different sketches where there were views of: Main Menu, Settings and Pause. Each outline has its own different specifications and each has its own connections with each other. At the group meeting, I presented these sketches and we discussed where there could be changes. In the end, after some discussions and ideas from the group members, small improvements were made.
+
+# Week 3
+This week we discussed with the group about the part of the game more specifically and divided the work for this week. At the beginning of the week, I wrote some priority requirements, what we need for the game to work, and some requirements that it would be nice for the game to have. Another part of my work this week was user interface requirements. There I briefly explained how the parts of the game will be presented to the user and how the user can deal with the functionality of the game.
