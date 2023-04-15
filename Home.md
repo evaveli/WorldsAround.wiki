@@ -13,6 +13,12 @@ We discussed all the adventages and disadvanteges for each of the ideas and we c
 
 In the second week of our meeting we decided that our project will be a platformer game . We decided this idea because we have done managment systems in other subjects and we want to do something different. After this we discussed the technologies that we will be used . The programming language that we decided was Python and the libraries are pygame and diagram. One of our team member , Terens Tare did a short introduction how our game will be designed and then implemened. Terens , together with the other members of the team did a schema of how the game will be organized and main components that we will include.
 
+# **_Week 03_**
+
+During the third week, the focus is on developing a clear vision for the game, including its core mechanics, setting, and style. This involves identifying the target audience, determining the game's genre and platform, and outlining the key features and gameplay mechanics that will make the game unique and engaging.
+Once the initial planning is complete, the next step was to create sketches and designs for the game's assets and elements. This  included concept art for characters, environments, and other assets, as well as detailed sketches of the game's levels, menus, and user interface. These designs will be used as a reference throughout the development process, helping to guide the creation of the final game.
+This process was very importent before we continue with the requirements of the game . By the way , each member is asked to think and write some requiremnts for the game that will be discussed next week.
+
 
 
 
