@@ -30,7 +30,7 @@ The task discussed for this week involves several aspects of our project:
 * **Eralba Korbi -> User Characteristics ; Assumptions ; Constrains ; Dependencies.**
 * **Emis Reka -> Functional dependencies (table).**
 * **Enri Shtjefni -> User Interface Requirements .**
-* **Eva Veli -> Learnability; Accessibility ; Efficiency ; Memorability; Satisfaction; Capacity; Availability; Latency; Monitoring.**
+* **Eva Veli -> Learnability; Accessibility ; Efficiency ; Memorability; Satisfaction; Capacity; Availability; Latency; Monitoring; Domain Requirements. **
 * **Marvin Hoxha ->Maintenance ; Operations ; Standards Compliance ; Portability ; Security ; Protection ; Authorization and Authentication.**
 * **Terens Tare -> Project Overview.**
 
