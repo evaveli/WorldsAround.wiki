@@ -1,4 +1,4 @@
-###  **Welcome to the  Worlds Around™ wiki!**
+**Welcome to the  Worlds Around™ wiki!**
 
 
 
