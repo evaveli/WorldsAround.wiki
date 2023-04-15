@@ -37,7 +37,7 @@ The task discussed for this week involves several aspects of our project:
 2. The second part of the task involves adding more features to the game. This includes new gameplay mechanics, additional levels, new characters or environments, and other features that enhance the user's experience.
 3. The third part of the task involves a front-end discussion, where the design and layout of the game's interface are discussed. This include the use of graphics, color schemes, and other visual elements that help to make the game engaging and intuitive for the user.
 4. The final part of the task involves a back-end discussion, where the technical aspects of the game are discussed. This include the use of programming languages, databases, and other tools and technologies that help to ensure the game runs smoothly and efficiently.
-*** Arbin Bici and Terens Tare will start working with this part.**
+* **Arbin Bici and Terens Tare will start working with this part.**
 
 
 
