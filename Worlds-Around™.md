@@ -1,4 +1,4 @@
-Welcome to the CEN-SE-2023 wiki!
+Welcome to the  Worlds Around™ wiki!
 
 # **_Week 01_**
 
