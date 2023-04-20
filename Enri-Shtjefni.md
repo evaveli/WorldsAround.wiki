@@ -6,3 +6,6 @@ After choosing the project idea that was the game, it was time to draw the sketc
 
 # Week 3
 This week we discussed with the group about the part of the game more specifically and divided the work for this week. At the beginning of the week, I wrote some priority requirements, what we need for the game to work, and some requirements that it would be nice for the game to have. Another part of my work this week was user interface requirements. There I briefly explained how the parts of the game will be presented to the user and how the user can deal with the functionality of the game.
+
+# Week 4
+This week, my main focus of our development was on creating user scenarios for the game with the help of my teammate Emis. We identified several key actions that users may take while playing the game, such as starting a new game, saving progress, using power-ups, and navigating the game environment. In addition to these in-game scenarios, we also outlined the various actions that users can take from the game's main menu and settings, such as adjusting game controls and sound settings. After we extended these scenarios by explaining them briefly. By understanding these user scenarios, we can better design and develop the game to meet the needs and expectations of our users.
