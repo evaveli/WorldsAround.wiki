@@ -61,6 +61,28 @@ The task discussed for this week involves several aspects of our project:
 
 _No meeting and no assigned tasks for this week._
 
+# **_Week 07_**
+
+The task discussed for this week involves these aspects of our project:
+
+1.Review the Use Case Diagram and apply changes to it before pushing it on GitHub
+
+2.The second part The first part of the task involves creating different types of diagrams to help understand and visualize the behavior of a software system. State diagrams, collaboration diagrams, and sequence diagrams are all types of UML (Unified Modeling Language) diagrams used in software development. The work division for these tasks is : 
+* **Emis Reka & Enri Shtejfni-> State Diagrams.**
+* **Eva Veli & Eralba Korbi -> DataFlow Diagrams .**
+* **Elvjo Fejzo -> Collaboration Diagrams.**
+* **Marvin Hoxha -> Sequence Diagrams.**
+* **Terens Tare & Arbin Bici -> Working on Code.**
+
+3.The third part of the task  involves defining the background of the game. This includes the game's setting, storyline, characters, and other background details. Defining the background helps to establish the game's overall tone and atmosphere and provides a foundation for the game's design and development.
+
+4.The fourth part of the task  involves creating sound effects and music for the game. Sound effects are used to enhance the player's immersion in the game by providing audio feedback for actions taken by the player or events that occur in the game world. Music sets the tone for the game, creating an emotional response in the player and helping to establish the overall atmosphere of the game. Developing a consistent and high-quality audio experience is essential for creating an engaging and immersive game.
+
+
+
+
+
+
 
 
 
