@@ -47,13 +47,12 @@ The task discussed for this week involves several aspects of our project:
 2.The second part of the task involves creating user scenarios, user cases, and use case diagrams. User scenarios are detailed descriptions of how a user interacts with the software system, while user cases describe specific interactions between a user and the system. A use case diagram is a graphical representation of the system's use cases and actors. These tools help to identify the system's requirements, and they provide a clear understanding of how the system should behave from the user's perspective.The work division for these tasks is : 
 * **Emis Reka & Enri Shtejfni-> User Scenarios.**
 * **Eva Veli & Eralba Korbi -> User Cases .**
-* **Elvjo Fejzo & Marvin Hoxha -> Use Case Diagrams.
+* **Elvjo Fejzo & Marvin Hoxha -> Use Case Diagrams.**
 * **Terens Tare & Arbin Bici -> Activity Diagrams.**
 
 3.The third part of the task involves identifying libraries and tools for the code. This involves selecting the software libraries and development tools that will be used to build the software system. These libraries and tools can include programming languages, frameworks, and third-party libraries that provide pre-written code for specific functions.
 
-4.The fourth part of the task involves creating an entity-relationship diagram (ERD). An ERD is a graphical representation of the relationships between the various entities (such as objects, tables, and attributes) that make up a system. The ERD helps to identify the data requirements of the system and the relationships between those data elements. This diagram provides a clear understanding of how data flows through the system and helps to ensure that the system is designed to handle the data effectively.
-* **Terens Tare did the ERD **
+4.The fourth part of the task involves creating an entity-relationship diagram (ERD). An ERD is a graphical representation of the relationships between the various entities (such as objects, tables, and attributes) that make up a system. The ERD helps to identify the data requirements of the system and the relationships between those data elements. This diagram provides a clear understanding of how data flows through the system and helps to ensure that the system is designed to handle the data effectively. _**Terens Tare did the ERD.**_
 
 
 
