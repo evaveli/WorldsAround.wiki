@@ -57,7 +57,8 @@ The task discussed for this week involves several aspects of our project:
 
 # **_Week 06_**
 
-**_Midterm Exam Week **. No meeting and no assigned task for this week._
+**Midterm Exam Week **. 
+_No meeting and no assigned tasks for this week._
 
 
 
