@@ -55,6 +55,10 @@ The task discussed for this week involves several aspects of our project:
 
 4.The fourth part of the task involves creating an entity-relationship diagram (ERD). An ERD is a graphical representation of the relationships between the various entities (such as objects, tables, and attributes) that make up a system. The ERD helps to identify the data requirements of the system and the relationships between those data elements. This diagram provides a clear understanding of how data flows through the system and helps to ensure that the system is designed to handle the data effectively. _**Terens Tare did the ERD.**_
 
+# **_Week 06_**
+
+**_Midterm Exam Week **. No meeting and no assigned task for this week._
+
 
 
 
