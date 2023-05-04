@@ -42,6 +42,7 @@ The task discussed for this week involves several aspects of our project:
 # **_Week 05_**
 
 The task discussed for this week involves several aspects of our project:
+
 1. The first part of the task involves prioritizing functional requirements. Functional requirements are the features or tasks that a software system needs to perform to meet the needs of its users. Prioritizing functional requirements involves identifying which requirements are most important to the success of the project and assigning them a priority level. 
 
 2.The second part of the task involves creating user scenarios, user cases, and use case diagrams. User scenarios are detailed descriptions of how a user interacts with the software system, while user cases describe specific interactions between a user and the system. A use case diagram is a graphical representation of the system's use cases and actors. These tools help to identify the system's requirements, and they provide a clear understanding of how the system should behave from the user's perspective.The work division for these tasks is : 
