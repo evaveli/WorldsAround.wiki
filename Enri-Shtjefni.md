@@ -14,6 +14,6 @@ This week we discussed with the group about the part of the game more specifical
 This week, my main focus of our development was on creating user scenarios for the game. I identified several key actions that users may take while playing the game, such as starting a new game, saving progress, using power-ups, and navigating the game environment. In addition to these in-game scenarios, we also outlined the various actions that users can take from the game's main menu and settings, such as adjusting game controls and sound settings. After I extended these scenarios by explaining them briefly. By understanding these user scenarios, we can better design and develop the game to meet the needs and expectations of our users.
 
 # Week 6
-### Midterm Exam Week
+## Midterm Exam Week
 
 # Week 7
