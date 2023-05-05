@@ -14,6 +14,7 @@ This week we discussed with the group about the part of the game more specifical
 This week, my main focus of our development was on creating user scenarios for the game. I identified several key actions that users may take while playing the game, such as starting a new game, saving progress, using power-ups, and navigating the game environment. In addition to these in-game scenarios, we also outlined the various actions that users can take from the game's main menu and settings, such as adjusting game controls and sound settings. After I extended these scenarios by explaining them briefly. By understanding these user scenarios, we can better design and develop the game to meet the needs and expectations of our users.
 
 # Week 6
-## Midterm Exam Week
+Midterm Exam Week
 
 # Week 7
+My work for this week was state diagrams for the game. Different states that a game object or system can be in were represented to give an effective way of visualization. These states based on certain conditions or events are designed to transition between them. With the help of the plantuml application, I designed these state diagrams. A diagram is for the game in general, how each different state would be connected to each other. Also, another diagram is for game levels and updating the points scored by the player. These diagrams are used to illustrate specific features or mechanics of the game to the team members.
