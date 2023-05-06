@@ -8,9 +8,11 @@ I recently created some game sketches using some online tools and committed them
 # Week 4
 This week I have worked on user characteristics, assumptions, constraints and also the dependencies of the project. First I collected some information and made some general research. Then I made a brief analysis on how the game works to help me better work on the particular duty. Each of the specific game description features was important. At first I started with the user characteristics, which are essential to consider in the development process, as they determine how users interact with the game. Then moved on with the assumptions. They are helpful in guiding the development decisions. Then worked on the constraints part, which refer to the limitations of the game development. Lastly, the dependencies was the last part which refer to the elements that are necessary for the game to work correctly. Overall, understanding user characteristics, dependencies, assumptions, and constraints is critical to designing and developing successful games that meet the needs and expectations of the target audience while working within resource limitations and constraints.
 # Week 5
+This week, I have worked  on the use case diagram for the game, outlining the various user interactions and system behaviors required for the platformer game to function seamlessly. In order to create a clear and concise diagram, I spent significant time researching and analyzing the requirements of the game, carefully considering the needs of the player. With a keen eye for detail, I ensured that every aspect of the game was covered in the diagram, including various use case scenarios. Through the work on the use case diagram, the essential features of the game helped to lay the groundwork for the development of an intuitive and user-friendly platformer game. I created the diagram using the open-source tool (PlantUML) to quickly write the use case diagram using the intuitive PlantUML language reference guide.
 
 
-# Week 5
+# Week 6
+Midterms Week -> Submitted the Work Draft of the project which required to describe the general idea of the project, the work done by the group and also the specific work done by each member of the group.
 
 
 # Week 7
