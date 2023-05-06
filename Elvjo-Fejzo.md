@@ -12,3 +12,9 @@ This week, once we settled on a general direction for the game, I worked on draf
 
 # **_Week 05_**
 In the fifth week I worked on use case diagrams. A use case diagram is a graphical representation of the system's use cases and actors. These tools aid in determining the system's needs and give a clear idea of how the system ought to operate from the viewpoint of its users.
+
+# **_Week 06_**
+Midterm Exam Week.
+
+# **_Week 07_**
+This week we started creating different types of diagrams to help understand and visualize the behavior of a software system. I worked on Collaboration Diagrams. A collaboration diagram, also known as a communication diagram, is an illustration of the relationships and interactions among software objects in the Unified Modeling Language (UML). We can use these diagrams to portray the dynamic behavior of a particular use case and define the role of each object.
