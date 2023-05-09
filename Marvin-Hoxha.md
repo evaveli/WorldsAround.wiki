@@ -1,1 +1,2 @@
 # **_Week 01_**
+On our first meeting, the team discussed the project ideas. From which 4 were the main topics : a airline Management System,a platformer game,a Supermarket Management System and a Epoka Football Club Managment System. From which we decided to go with a platform game as it would be a really interesting project to work on.
