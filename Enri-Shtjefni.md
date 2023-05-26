@@ -21,3 +21,6 @@ My work for this week was state diagrams for the game. Different states that a g
 
 # Week 8
 My work for this week continued at the state diagrams for the game. With the plantuml application, some small changes were made to the diagrams created last week.
+
+# Week 9 & 10
+My task was to deal with the deployment diagram which illustrates the physical deployment of software components and their relationships in our system.
