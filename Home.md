@@ -83,13 +83,20 @@ The task discussed for this week involves these aspects of our project:
 
 The task discussed involves several aspects related to software development and game design:
 
-State diagrams: State diagrams are graphical representations that depict the various states of a system or an object and the transitions between those states. They are commonly used to model the behavior and lifecycle of objects in a software system. State diagrams help visualize the flow of control and data within the system, allowing developers to understand how the system behaves in different scenarios.
+1.State diagrams: State diagrams are graphical representations that depict the various states of a system or an object and the transitions between those states. They are commonly used to model the behavior and lifecycle of objects in a software system. State diagrams help visualize the flow of control and data within the system, allowing developers to understand how the system behaves in different scenarios.
 
-Data flow diagrams: Data flow diagrams (DFDs) illustrate the flow of data within a system or a process. They show how data is input, processed, and outputted throughout the system. DFDs use various symbols to represent data sources, processes, data storage, and data destinations. These diagrams help in understanding the data flow and transformations within the system, enabling better analysis and design of the system's functionality.
+2.Data flow diagrams: Data flow diagrams (DFDs) illustrate the flow of data within a system or a process. They show how data is input, processed, and outputted throughout the system. DFDs use various symbols to represent data sources, processes, data storage, and data destinations. These diagrams help in understanding the data flow and transformations within the system, enabling better analysis and design of the system's functionality.
 
-Collaboration and sequence diagrams: Collaboration diagrams, also known as communication diagrams, illustrate the interactions and relationships between objects in a system. They show how objects collaborate and exchange messages to accomplish a specific task or scenario. Sequence diagrams, on the other hand, depict the chronological sequence of interactions between objects, including the messages exchanged and the order of execution. Both collaboration and sequence diagrams provide a visual representation of the dynamic behavior of a system and aid in understanding the communication and interaction patterns.
+3.Collaboration and sequence diagrams: Collaboration diagrams, also known as communication diagrams, illustrate the interactions and relationships between objects in a system. They show how objects collaborate and exchange messages to accomplish a specific task or scenario. Sequence diagrams, on the other hand, depict the chronological sequence of interactions between objects, including the messages exchanged and the order of execution. Both collaboration and sequence diagrams provide a visual representation of the dynamic behavior of a system and aid in understanding the communication and interaction patterns.
 
-Characters of the game: The task also involves discussing the characters of the game. Characters are the virtual entities that players interact with within the game world. They can be protagonists, non-playable characters (NPCs), enemies, or any other entities that play a role in the game's narrative and gameplay. Character design involves creating their appearance, abilities, personalities, and backstory. Developing compelling and well-designed characters adds depth and immersion to the game, engaging players in their journey and interactions within the game world.
+4.Characters of the game: Characters are the virtual entities that players interact with within the game world.
+
+5.The work division for next week is : 
+* **Terens Tare & Enri Shtejfni-> Deployment Diagrams.**
+* **Eva Veli & Eralba Korbi -> Class Diagrams .**
+* **Elvjo Fejzo & Arbin Bici -> Component Diagrams.**
+* **Emis Reka & Marvin Hoxha -> Object Diagrams.**
+* **Terens Tare & Arbin Bici -> Working on Code.**
 
 
 
