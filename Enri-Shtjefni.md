@@ -26,4 +26,4 @@ My work for this week continued at the state diagrams for the game. With the pla
 My task was to deal with the deployment diagram which illustrates the physical deployment of software components and their relationships in our system.
 
 # Week 11
-This week I dealt with state diagrams again because they were still unfinished. A new state diagram was added regarding the part of how the state of the enemy will be when the player is interacting with him.
+This week I dealt with state diagrams again because they were still unfinished. A new state diagram was added regarding the part of how the state of the enemy will be when the player is interacting with him. I also did the project planning with the network graph.
